@@ -39,7 +39,7 @@ jobs:
 
     steps:
     - uses: actions/checkout@v7.0.1
-    - uses: nanasess/setup-chromedriver@v3.0.0
+    - uses: nanasess/setup-chromedriver@v3.1.0
     - name: Set up Ruby
       uses: ruby/setup-ruby@v1.346.0
       with:
